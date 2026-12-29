@@ -1,0 +1,7 @@
+Solo datos sintéticos. Entrenamiento 125 días; prueba 55 días; bootstrap 199/199.
+Forma Gamma: 8.206424; escala: 0.366136; generación esperada red: 325.154 kg/día.
+Alertas: []
+                                      Prueba  Estadistico  p_bootstrap  p_Holm  Resultado
+     Frecuencia Poisson (máximo KS discreto)     0.052271        0.845     1.0 No rechazo
+       Peso dado N: Gamma (máximo KS de PIT)     0.088906        0.705     1.0 No rechazo
+Peso diario Poisson-Gamma (máximo KS de PIT)     0.073259        0.720     1.0 No rechazo

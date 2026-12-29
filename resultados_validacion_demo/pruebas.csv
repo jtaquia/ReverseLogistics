@@ -1,0 +1,4 @@
+Prueba,Estadistico,p_bootstrap,p_Holm,Resultado
+Frecuencia Poisson (máximo KS discreto),0.0522714546103817,0.845,1.0,No rechazo
+Peso dado N: Gamma (máximo KS de PIT),0.08890588747982653,0.705,1.0,No rechazo
+Peso diario Poisson-Gamma (máximo KS de PIT),0.07325915684061815,0.72,1.0,No rechazo

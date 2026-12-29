@@ -1,0 +1,2 @@
+﻿Ruta,Depósito,Secuencia,Capacidad_kg,Carga_kg,Reserva_kg,Utilización_%,Km_modelo,Horas_estimadas,Costo_ruta_S,Prob_exceso_MC_validacion
+1,D2,D2 → C6 → C5 → C3 → C1 → C2 → C4 → D2,3000,2359.268974153505,2359.268974153505,78.64229913845017,26.46632766038854,2.3822109220129515,272.63938978869936,0.0
